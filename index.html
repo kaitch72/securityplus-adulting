@@ -1,0 +1,310 @@
+=<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Your Money, Your Future</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="game">
+
+        <!-- =====================================
+             MAIN GAME AREA
+        ====================================== -->
+
+        <main class="game-screen">
+
+            <div class="chapter" id="chapter">
+                CHAPTER 1
+            </div>
+
+            <h1 id="title">
+                Your First Job
+            </h1>
+
+            <p id="description">
+                Congratulations! You just got your first part-time job.
+            </p>
+
+
+            <!-- EVENT / DECISION BOX -->
+
+            <div class="event-box">
+
+                <h2 id="event-title">
+                    Your First Paycheck 💵
+                </h2>
+
+                <p id="event-text">
+                    You received your first paycheck of $500.
+                    What will you do with it?
+                </p>
+
+
+                <!-- CHOICES -->
+
+                <div id="choices" class="choices">
+
+                    <button onclick="makeChoice()">
+                        💰 Save $300
+                    </button>
+
+                    <button class="disabled-choice" disabled>
+                        🛍️ Spend $300
+                    </button>
+
+                    <button class="disabled-choice" disabled>
+                        ⚖️ Split It
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- CONTINUE BUTTON -->
+
+            <button
+                id="next-button"
+                class="next-button hidden">
+                Continue →
+            </button>
+
+        </main>
+
+
+        <!-- =====================================
+             PHONE
+        ====================================== -->
+
+        <aside class="phone-area">
+
+            <div class="phone">
+
+                <!-- PHONE SPEAKER / CAMERA -->
+
+                <div class="phone-speaker"></div>
+
+
+                <div class="phone-screen">
+
+                    <!-- STATUS BAR -->
+
+                    <div class="status-bar">
+
+                        <span>9:41</span>
+
+                        <span>
+                            ● ● ●
+                        </span>
+
+                    </div>
+
+
+                    <!-- FINANCIAL WELLNESS -->
+
+                    <div class="wellness-meter">
+
+                        <div class="wellness-header">
+
+                            <span>
+                                Financial Wellness
+                            </span>
+
+                            <strong id="wellness-score">
+                                75
+                            </strong>
+
+                        </div>
+
+                        <div class="wellness-bar">
+
+                            <div
+                                id="wellness-fill"
+                                class="wellness-fill">
+                            </div>
+
+                        </div>
+
+                        <div
+                            id="wellness-label"
+                            class="wellness-label">
+                            Doing Well
+                        </div>
+
+                    </div>
+
+
+                    <!-- BANKING APP -->
+
+                    <div class="bank-app">
+
+
+                        <!-- APP HEADER -->
+
+                        <div class="bank-header">
+
+                            <span>
+                                My Money
+                            </span>
+
+                            <span>
+                                •••
+                            </span>
+
+                        </div>
+
+
+                        <div class="welcome">
+                            Good morning 👋
+                        </div>
+
+
+                        <!-- CHECKING -->
+
+                        <div class="balance-card">
+
+                            <div class="small-label">
+                                Checking
+                            </div>
+
+                            <div
+                                id="checking-balance"
+                                class="big-balance">
+                                $500.00
+                            </div>
+
+                        </div>
+
+
+                        <!-- OTHER ACCOUNTS -->
+
+                        <div class="account-card">
+
+                            <div>
+                                <span class="account-name">
+                                    Savings
+                                </span>
+
+                                <span id="savings-balance">
+                                    $300.00
+                                </span>
+                            </div>
+
+
+                            <div>
+                                <span class="account-name">
+                                    Credit Card
+                                </span>
+
+                                <span id="credit-balance">
+                                    $0.00
+                                </span>
+                            </div>
+
+
+                            <div>
+                                <span class="account-name">
+                                    Available Credit
+                                </span>
+
+                                <span id="available-credit">
+                                    —
+                                </span>
+                            </div>
+
+
+                            <div>
+                                <span class="account-name">
+                                    Debt
+                                </span>
+
+                                <span id="debt-balance">
+                                    $0.00
+                                </span>
+                            </div>
+
+                        </div>
+
+
+                        <!-- CREDIT SCORE -->
+
+                        <div class="credit-card">
+
+                            <div class="small-label">
+                                Credit Score
+                            </div>
+
+                            <div
+                                id="credit-score"
+                                class="credit-score">
+                                —
+                            </div>
+
+                        </div>
+
+
+                        <!-- SAVINGS GOAL -->
+
+                        <div class="goal-card">
+
+                            <div class="small-label">
+                                🎓 Savings Goal
+                            </div>
+
+                            <strong>
+                                College
+                            </strong>
+
+                            <div class="progress-bar">
+
+                                <div
+                                    id="goal-progress"
+                                    class="goal-progress">
+                                </div>
+
+                            </div>
+
+                            <small id="goal-text">
+                                $300 / $5,000
+                            </small>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- PHONE NAVIGATION -->
+
+                    <div class="phone-nav">
+
+                        <span>⌂</span>
+
+                        <span>💰</span>
+
+                        <span>🎯</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </aside>
+
+    </div>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="game.js"></script>
+
+</body>
+
+</html>
